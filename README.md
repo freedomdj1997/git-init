@@ -1,2 +1,10 @@
 # git-init
 git add
+git commit
+git branch
+git checkout
+git status
+git log
+git revert
+git branch
+git merge
